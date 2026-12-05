@@ -11,6 +11,8 @@ These are prompt and production guides. They do not control VideoExpress automat
 - [Mini-drama animal Shorts](workflows/mini-drama-animal-shorts.md) — hook-first, fast-paced animal stories with a clear turn and payoff, personalized for the AJ-AI style.
 - [Two-character VideoExpress agent](workflows/videoexpress-two-character-agent/README.md) — general two-character stories, 10-second clips or 30-second videos made from three 10-second scenes, with continuity and timeline export checks.
 
+- [Your voice videos](workflows/your-voice-videos/README.md) — optional CloneVoice narration + private VideoExpress footage + editable/captioned Videosly assembly. Requires supported account connections and allowance; one Videosly assembly at a time.
+
 ## Playlists
 
 - [AJ-AI Animal Mini-Dramas — Season 1](playlists/aj-ai-animal-mini-dramas-season-1.md) — an eight-episode connected Shorts season following Pip the squirrel through a park rebuilding after a storm.
